@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 210" width="520" height="210" role="img" aria-label="Hunar Ka Safar">
+  <defs>
+    <linearGradient id="hks-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2B7FD4"/>
+      <stop offset="1" stop-color="#1A9E82"/>
+    </linearGradient>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@600&amp;family=Lexend+Deca:wght@800&amp;display=swap');
+    </style>
+  </defs>
+  <!-- Urdu Nastaliq wordmark -->
+  <text x="260" y="100" text-anchor="middle" direction="rtl"
+        font-family="'Noto Nastaliq Urdu', serif" font-size="64" font-weight="600"
+        fill="url(#hks-grad)">ہنر کا سفر</text>
+  <!-- Flourish swoosh -->
+  <path d="M150 138 Q 260 122 372 136" stroke="url(#hks-grad)" stroke-width="5"
+        fill="none" stroke-linecap="round"/>
+  <!-- Latin subtitle -->
+  <text x="260" y="182" text-anchor="middle"
+        font-family="'Lexend Deca', sans-serif" font-size="17" font-weight="800"
+        letter-spacing="6" fill="#1A9E82">HUNAR KA SAFAR</text>
+</svg>

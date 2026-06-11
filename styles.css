@@ -145,8 +145,10 @@ section { position: relative; }
 }
 .nav.scrolled { box-shadow: 0 6px 26px rgba(13,43,78,0.08); border-bottom-color: var(--border-light); background: rgba(255,255,255,0.9); }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; }
-.logo { display: flex; align-items: center; gap: 9px; font-family: var(--font-head); font-weight: 800; font-size: 21px; color: var(--blue-deep); letter-spacing: -0.02em; }
-.logo .logo-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 4px rgba(26,158,130,0.18); }
+.logo { display: inline-flex; flex-direction: column; align-items: center; gap: 0; line-height: 1; }
+.logo .logo-ur { font-family: 'Noto Nastaliq Urdu', serif; direction: rtl; font-weight: 600; font-size: 22px; line-height: 1.7; padding: 0 4px; white-space: nowrap; background: linear-gradient(95deg, var(--blue-mid), var(--teal)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.logo .logo-swoosh { width: 86%; height: 9px; margin-top: -7px; }
+.logo .logo-swoosh path { stroke: var(--teal); }
 .nav-links { display: flex; align-items: center; gap: 34px; }
 .nav-links a { font-weight: 600; font-size: 15.5px; color: var(--text-mid); transition: color .2s; }
 .nav-links a:hover, .nav-links a.active { color: var(--blue-mid); }
@@ -312,7 +314,9 @@ section { position: relative; }
 /* ---------- Footer ---------- */
 .footer { background: #060F18; color: rgba(255,255,255,0.66); padding: 70px 0 0; }
 .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1.2fr; gap: 40px; padding-bottom: 50px; }
-.footer .logo { color: #fff; margin-bottom: 16px; }
+.footer .logo { margin-bottom: 16px; align-items: flex-start; }
+.footer .logo .logo-ur { background: linear-gradient(95deg, var(--accent-glow), #3FD8B4); -webkit-background-clip: text; background-clip: text; }
+.footer .logo .logo-swoosh path { stroke: var(--accent-glow); }
 .footer .f-desc { font-size: 15px; max-width: 300px; margin-bottom: 14px; }
 .footer .urdu { color: var(--teal); font-size: 14.5px; }
 .footer h4 { color: #fff; font-size: 15px; margin-bottom: 18px; letter-spacing: 0.04em; }

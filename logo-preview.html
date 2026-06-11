@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hunar Ka Safar — Logo Concepts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Gulzar&family=Lexend+Deca:wght@400;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --blue-deep:#0D2B4E; --blue-mid:#2B7FD4; --teal:#1A9E82;
+    --accent:#5BC4FF; --blue-light:#EBF4FF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Lexend Deca',sans-serif;background:#F5F9FF;color:var(--blue-deep);padding:48px}
+  .nasta{font-family:'Noto Nastaliq Urdu',serif;direction:rtl;line-height:2.1}
+  .gulzar{font-family:'Gulzar',serif;direction:rtl;line-height:1.6}
+  h1.page{font-weight:900;font-size:30px;text-align:center;margin-bottom:6px}
+  p.sub{text-align:center;color:#3D5478;margin-bottom:40px;font-size:14px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:1100px;margin:0 auto}
+  .card{border-radius:24px;padding:54px 40px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;min-height:240px;position:relative;overflow:hidden}
+  .light{background:#fff;box-shadow:0 12px 34px rgba(13,43,78,.10)}
+  .dark{background:linear-gradient(135deg,#0D2B4E 0%,#123a63 100%)}
+  .tag{position:absolute;top:16px;left:18px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#7A94B0}
+  .dark .tag{color:#5e7fa6}
+  .latin{font-family:'Lexend Deca';font-weight:800;letter-spacing:.32em;text-transform:uppercase;font-size:12px;color:var(--teal)}
+  .dark .latin{color:var(--accent)}
+
+  /* ---- Concept 1: Wordmark + glowing dot ---- */
+  .c1 .nasta{font-size:58px;color:var(--blue-deep);font-weight:600}
+  .dot{display:inline-block;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--accent),var(--teal));box-shadow:0 0 0 6px rgba(26,158,130,.14);vertical-align:middle;margin-left:14px}
+
+  /* ---- Concept 2: Gradient fill + flourish underline ---- */
+  .c2 .nasta{font-size:62px;font-weight:700;background:linear-gradient(95deg,var(--blue-mid),var(--teal));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .swoosh{width:230px;height:18px}
+
+  /* ---- Concept 3: Emblem badge ---- */
+  .badge{width:150px;height:150px;border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;background:radial-gradient(circle at 50% 40%,#fff,#EBF4FF);border:2px solid var(--blue-light)}
+  .badge::before{content:"";position:absolute;inset:8px;border-radius:50%;border:1.5px dashed rgba(43,127,212,.35)}
+  .badge .nasta{font-size:30px;color:var(--blue-deep);font-weight:600;text-align:center}
+  .star{position:absolute;top:-6px;right:18px;color:var(--teal)}
+
+  /* ---- Concept 4: Dark stacked lockup ---- */
+  .c4 .nasta{font-size:60px;color:#fff;font-weight:600}
+  .c4 .accentword{color:var(--accent)}
+  .divider{width:64px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--teal))}
+
+  /* ---- Concept 5: Gulzar bold display ---- */
+  .c5 .gulzar{font-size:66px;color:var(--blue-deep)}
+  .c5 .accentword{color:var(--teal)}
+
+  /* ---- Concept 6: horizontal lockup (icon + word) dark ---- */
+  .lock{display:flex;align-items:center;gap:22px;direction:rtl}
+  .mark{width:64px;height:64px;flex:none}
+  .c6 .nasta{font-size:46px;color:#fff;font-weight:600}
+</style>
+</head>
+<body>
+  <h1 class="page">ہنر کا سفر — Logo Concepts</h1>
+  <p class="sub">Urdu Nastaliq / Gulzar calligraphy · brand palette (deep blue · mid blue · teal)</p>
+
+  <div class="grid">
+
+    <!-- 1 -->
+    <div class="card light c1">
+      <span class="tag">01 · Wordmark + dot</span>
+      <div class="nasta">ہنر کا سفر<span class="dot"></span></div>
+      <div class="latin">Hunar Ka Safar</div>
+    </div>
+
+    <!-- 2 -->
+    <div class="card light c2">
+      <span class="tag">02 · Gradient + flourish</span>
+      <div class="nasta">ہنر کا سفر</div>
+      <svg class="swoosh" viewBox="0 0 230 18" fill="none">
+        <path d="M4 11 C 60 2, 110 2, 150 8 S 210 16, 226 6" stroke="url(#g2)" stroke-width="4" stroke-linecap="round"/>
+        <defs><linearGradient id="g2" x1="0" y1="0" x2="230" y2="0">
+          <stop stop-color="#2B7FD4"/><stop offset="1" stop-color="#1A9E82"/>
+        </linearGradient></defs>
+      </svg>
+      <div class="latin">Hunar Ka Safar</div>
+    </div>
+
+    <!-- 3 -->
+    <div class="card light c3">
+      <span class="tag">03 · Emblem badge</span>
+      <div class="badge">
+        <svg class="star" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 6.5L21 9l-5 4.3L17.5 20 12 16.4 6.5 20 8 13.3 3 9l6.4-.5z"/></svg>
+        <div class="nasta">ہنر<br>کا سفر</div>
+      </div>
+      <div class="latin">Hunar Ka Safar</div>
+    </div>
+
+    <!-- 4 -->
+    <div class="card dark c4">
+      <span class="tag">04 · Dark lockup</span>
+      <div class="nasta">ہنر کا <span class="accentword">سفر</span></div>
+      <div class="divider"></div>
+      <div class="latin">Hunar Ka Safar</div>
+    </div>
+
+    <!-- 5 -->
+    <div class="card light c5">
+      <span class="tag">05 · Gulzar bold</span>
+      <div class="gulzar">ہنر کا <span class="accentword">سفر</span></div>
+      <div class="latin">Hunar Ka Safar</div>
+    </div>
+
+    <!-- 6 -->
+    <div class="card dark c6">
+      <span class="tag">06 · Icon lockup (compass)</span>
+      <div class="lock">
+        <div class="nasta">ہنر کا سفر</div>
+        <svg class="mark" viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="32" r="29" stroke="url(#g6)" stroke-width="3"/>
+          <path d="M32 14 L38 30 L32 50 L26 30 Z" fill="#5BC4FF"/>
+          <path d="M32 50 L26 30 L32 14" fill="#1A9E82"/>
+          <circle cx="32" cy="32" r="3.5" fill="#fff"/>
+          <defs><linearGradient id="g6" x1="3" y1="3" x2="61" y2="61">
+            <stop stop-color="#5BC4FF"/><stop offset="1" stop-color="#1A9E82"/>
+          </linearGradient></defs>
+        </svg>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
