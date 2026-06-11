@@ -1,5 +1,5 @@
 /* ============================================================
-   Huna Ka Safar — Assessment Engine
+   Hunar Ka Safar — Assessment Engine
    48 questions · 8 per RIASEC type · Roman Urdu / English mix
    ============================================================ */
 (function () {

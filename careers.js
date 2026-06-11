@@ -1,5 +1,5 @@
 /* ============================================================
-   Huna Ka Safar — Career Library (search + filter + expand)
+   Hunar Ka Safar — Career Library (search + filter + expand)
    ============================================================ */
 (function () {
   'use strict';

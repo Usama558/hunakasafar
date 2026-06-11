@@ -1,5 +1,5 @@
 /* ============================================================
-   Huna Ka Safar — Results Engine
+   Hunar Ka Safar — Results Engine
    Reads ?code=IAS&name=...&r=..&i=.. (scores), renders result
    ============================================================ */
 (function () {
