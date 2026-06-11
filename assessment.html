@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Assessment — Huna Ka Safar</title>
+<meta name="description" content="48 sawal, 12 minute. Apna RIASEC personality code maloom karo." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body class="assess-body">
+
+<!-- progress -->
+<div class="progress-fixed"><div class="pf-fill" id="pfFill"></div></div>
+<div class="assess-top">
+  <div class="wrap at-inner">
+    <a href="index.html" class="logo"><span class="logo-dot"></span>Huna Ka Safar</a>
+    <div class="at-count" id="atCount" style="display:none">Sawal <span id="qCur">1</span> / 48</div>
+  </div>
+</div>
+
+<main class="assess-stage">
+  <div class="assess-inner">
+
+    <!-- GATE -->
+    <div class="gate-card reveal in" id="gate">
+      <span class="eyebrow"><span class="dot"></span>12 minute · 48 sawal · bilkul free</span>
+      <h1>Shuru karne se pehle…</h1>
+      <p>Bas thodi si details — taake hum tumhara result tumhare naam ke saath ready kar saken.</p>
+      <span class="urdu">"Dil se jawab dena — yahan koi sahi ya ghalat nahi."</span>
+      <form id="gateForm">
+        <div class="field">
+          <label>Tumhara naam</label>
+          <input type="text" name="name" id="gName" placeholder="e.g. Ali Raza" required />
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input type="email" name="email" id="gEmail" placeholder="tum@email.com" required />
+        </div>
+        <div class="field">
+          <label>Umar <span class="opt">(optional)</span></label>
+          <input type="number" name="age" id="gAge" placeholder="e.g. 17" min="10" max="60" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg" style="width:100%; justify-content:center;">Test Shuru Karo
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+    </div>
+
+    <!-- QUESTION -->
+    <div class="q-card" id="qCard" style="display:none">
+      <span class="q-type" id="qType">REALISTIC</span>
+      <h2 class="q-text" id="qText">Question goes here</h2>
+      <div class="opts" id="opts"></div>
+      <div class="q-nav">
+        <button class="q-back" id="qBack" disabled>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+          Pichla
+        </button>
+        <span class="q-hint" id="qHint">Apna jawab chuno — agla khud aa jaayega</span>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<script src="assessment.js"></script>
+</body>
+</html>
